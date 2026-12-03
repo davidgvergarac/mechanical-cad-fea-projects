@@ -1,0 +1,11 @@
+*.rst
+*.rth
+*.rmg
+*.mechdb
+*.dat
+*.err
+*.log
+*.out
+~$*
+Thumbs.db
+.DS_Store

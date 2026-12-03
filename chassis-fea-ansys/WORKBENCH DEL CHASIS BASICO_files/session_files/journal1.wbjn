@@ -1,0 +1,25 @@
+# encoding: utf-8
+# 2025 R2
+SetScriptVersion(Version="25.2.170")
+template1 = GetTemplate(
+    TemplateName="Static Structural",
+    Solver="ANSYS")
+system1 = template1.CreateSystem()
+geometry1 = system1.GetContainer(ComponentName="Geometry")
+geometry1.SetFile(FilePath="C:/Users/hoyos/OneDrive/Desktop/Proyecto Final Elementos Finitos/CHASIS BASICO.STEP")
+Save(Overwrite=True)
+system2 = template1.CreateSystem(
+    Position="Right",
+    RelativeTo=system1)
+Refresh()
+system2.Delete()
+model1 = system1.GetContainer(ComponentName="Model")
+model1.Edit()
+Save(Overwrite=True)
+Save(Overwrite=True)
+Save(Overwrite=True)
+Save(Overwrite=True)
+Save(Overwrite=True)
+Save(Overwrite=True)
+Save(Overwrite=True)
+Save(Overwrite=True)
